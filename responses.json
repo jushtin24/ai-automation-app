@@ -1,0 +1,23 @@
+[
+  {
+    "input": "={{$json.input}}",
+    "response": "={{$json.response}}",
+    "timestamp": "={{$json.timestamp}}"
+  },
+  {
+    "reply": "={{$json.response}}"
+  },
+  {
+    "reply": "={{$json.response}}"
+  },
+  {
+    "input": "tell me a joke",
+    "response": "={{$json.response}}",
+    "timestamp": "2026-05-12T15:11:06.786Z"
+  },
+  {
+    "input": "tell me a joke",
+    "response": "={{$json.response}}",
+    "timestamp": "2026-05-12T15:14:15.396Z"
+  }
+]
